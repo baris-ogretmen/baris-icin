@@ -1,0 +1,2 @@
+# baris-icin
+eğitim 
